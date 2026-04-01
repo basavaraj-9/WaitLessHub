@@ -23,37 +23,99 @@ const departmentsData = [
   {
     name: 'Dermatology',
     description: 'Skin and hair care.'
+  },
+  {
+    name: 'Pediatrics',
+    description: 'Child and infant care.'
+  },
+  {
+    name: 'ENT',
+    description: 'Ear, Nose, and Throat care.'
+  },
+  {
+    name: 'Oncology',
+    description: 'Cancer treatment.'
+  },
+  {
+    name: 'Psychiatry',
+    description: 'Mental health care.'
+  },
+  {
+    name: 'General Medicine',
+    description: 'Primary care and general health consultations.'
   }
 ];
 
 const doctorsData = [
   {
-    name: 'Dr. John Smith',
+    name: 'Dr. Ramesh Sharma',
     specialization: 'Heart Specialist',
     departmentName: 'Cardiology',
     working_hours: { start: '09:00', end: '17:00' },
     queueLimitPerHour: 5
   },
   {
-    name: 'Dr. Sarah Johnson',
+    name: 'Dr. Priya Patel',
     specialization: 'Brain Specialist',
     departmentName: 'Neurology',
     working_hours: { start: '10:00', end: '18:00' },
     queueLimitPerHour: 4
   },
   {
-    name: 'Dr. Michael Lee',
+    name: 'Dr. Vikram Singh',
     specialization: 'Bone Specialist',
     departmentName: 'Orthopedics',
     working_hours: { start: '08:30', end: '15:30' },
     queueLimitPerHour: 6
   },
   {
-    name: 'Dr. Emily Brown',
+    name: 'Dr. Ananya Desai',
     specialization: 'Skin Specialist',
     departmentName: 'Dermatology',
     working_hours: { start: '09:30', end: '16:30' },
     queueLimitPerHour: 5
+  },
+  {
+    name: 'Dr. Rajesh Kumar',
+    specialization: 'Child Specialist',
+    departmentName: 'Pediatrics',
+    working_hours: { start: '08:00', end: '14:00' },
+    queueLimitPerHour: 6
+  },
+  {
+    name: 'Dr. Meera Reddy',
+    specialization: 'Child Specialist (Neonatal)',
+    departmentName: 'Pediatrics',
+    working_hours: { start: '10:00', end: '18:00' },
+    queueLimitPerHour: 4
+  },
+  {
+    name: 'Dr. Sanjay Gupta',
+    specialization: 'ENT Specialist',
+    departmentName: 'ENT',
+    working_hours: { start: '09:00', end: '16:00' },
+    queueLimitPerHour: 7
+  },
+  {
+    name: 'Dr. Neha Verma',
+    specialization: 'Oncologist',
+    departmentName: 'Oncology',
+    working_hours: { start: '10:00', end: '17:00' },
+    queueLimitPerHour: 3
+  },
+  {
+    name: 'Dr. Amit Joshi',
+    specialization: 'Psychiatrist',
+    departmentName: 'Psychiatry',
+    working_hours: { start: '09:00', end: '17:00' },
+    queueLimitPerHour: 3
+  },
+  {
+    name: 'Dr. Arjun Mehta',
+    specialization: 'General Physician',
+    departmentName: 'General Medicine',
+    working_hours: { start: '08:00', end: '20:00' },
+    queueLimitPerHour: 8
   }
 ];
 

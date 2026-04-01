@@ -1,11 +1,15 @@
 import React from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext.jsx';
+import { useTheme } from '../context/ThemeContext.jsx';
+import { useTranslation } from 'react-i18next';
 
 export const Layout = ({ children }) => {
   const { user, logout } = useAuth();
   const location = useLocation();
   const navigate = useNavigate();
+  const { theme, toggleTheme } = useTheme();
+  const { t, i18n } = useTranslation();
 
   const navItems = [
     { to: '/', label: 'Dashboard', roles: ['user', 'staff', 'admin'] },
@@ -24,6 +28,11 @@ export const Layout = ({ children }) => {
 
   const isActive = (path) => location.pathname === path;
 
+  const toggleLanguage = () => {
+    const newLang = i18n.language === 'en' ? 'hi' : 'en';
+    i18n.changeLanguage(newLang);
+  };
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-slate-50">
       <header className="border-b border-slate-800/60 bg-slate-950/70 backdrop-blur">
@@ -41,7 +50,13 @@ export const Layout = ({ children }) => {
               </p>
             </div>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex items-center space-x-4">
+            <button onClick={toggleLanguage} className="text-xs font-medium text-slate-300 hover:text-primary-400">
+              {i18n.language === 'en' ? 'हिंदी' : 'English'}
+            </button>
+            <button onClick={toggleTheme} className="text-xs font-medium text-slate-300 hover:text-primary-400">
+              {theme === 'light' ? '🌙' : '☀️'}
+            </button>
             {user && (
               <span className="text-xs sm:text-sm text-slate-300">
                 {user.name}{' '}

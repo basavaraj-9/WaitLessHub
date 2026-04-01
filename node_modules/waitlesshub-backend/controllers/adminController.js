@@ -50,13 +50,25 @@ export const getAnalytics = async (req, res, next) => {
     const waitingTokens = await Token.countDocuments({ status: 'Waiting' });
     const completedTokens = await Token.countDocuments({ status: 'Completed' });
 
+    // Simple peak hours heatmap grouping by hour of Token creation
+    const peakHoursData = await Token.aggregate([
+      { 
+        $group: { 
+          _id: { $hour: "$created_at" }, 
+          count: { $sum: 1 } 
+        } 
+      },
+      { $sort: { _id: 1 } }
+    ]);
+
     res.json({
       usersCount,
       doctorsCount,
       tokensCount,
       appointmentsCount,
       waitingTokens,
-      completedTokens
+      completedTokens,
+      peakHours: peakHoursData
     });
   } catch (err) {
     next(err);

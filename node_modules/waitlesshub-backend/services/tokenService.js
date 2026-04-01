@@ -13,7 +13,7 @@ export const getNextTokenNumberForDoctor = async (doctorId) => {
   return lastNumber + 1;
 };
 
-export const generateTokenForPatient = async ({ patientId, doctorId, priority }, appInstance) => {
+export const generateTokenForPatient = async ({ patientId, doctorId, priority, isStandby = false }, appInstance) => {
   const doctor = await Doctor.findById(doctorId);
   if (!doctor) {
     throw new Error('Doctor not found');
@@ -33,7 +33,8 @@ export const generateTokenForPatient = async ({ patientId, doctorId, priority },
     ]
   });
 
-  const estimatedWait = estimateWaitingTimeMinutes({
+  const estimatedWait = await estimateWaitingTimeMinutes({
+    doctorId,
     tokensAhead,
     averageConsultationTime: doctor.average_consultation_time
   });
@@ -52,7 +53,8 @@ export const generateTokenForPatient = async ({ patientId, doctorId, priority },
     doctor_id: doctorId,
     priority,
     estimated_wait_time_minutes: estimatedWait,
-    qr_code_url: qrCodeUrl
+    qr_code_url: qrCodeUrl,
+    is_standby: isStandby
   });
 
   const io = appInstance.get('io');

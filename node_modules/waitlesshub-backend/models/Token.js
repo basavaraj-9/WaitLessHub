@@ -12,9 +12,15 @@ const tokenSchema = new mongoose.Schema(
     },
     status: {
       type: String,
-      enum: ['Waiting', 'Called', 'Completed', 'Cancelled'],
+      enum: ['Waiting', 'Called', 'Completed', 'Cancelled', 'No Show'],
       default: 'Waiting'
     },
+    is_standby: { type: Boolean, default: false },
+    transferred_from: { type: mongoose.Schema.Types.ObjectId, ref: 'Doctor' },
+    check_in_time: { type: Date },
+    called_at: { type: Date },
+    completed_at: { type: Date },
+    counter_id: { type: mongoose.Schema.Types.ObjectId, ref: 'Counter' },
     qr_code_url: { type: String },
     estimated_wait_time_minutes: { type: Number }
   },

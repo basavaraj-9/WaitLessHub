@@ -1,0 +1,102 @@
+2026-04-02 00:20:22 [warn]: SMTP credentials not provided. Email functionality is disabled.
+2026-04-02 00:20:23 [info]: MongoDB connected
+2026-04-02 00:20:23 [info]: Initializing cron jobs
+2026-04-02 00:20:23 [info]: Server running on port 5000
+2026-04-02 00:20:36 [info]: GET /api/auth/me 401 33ms
+2026-04-02 00:20:37 [info]: GET /api/auth/me 401 177ms
+2026-04-02 00:20:55 [info]: POST /api/auth/login 403 98ms
+2026-04-02 00:20:59 [info]: POST /api/auth/login 403 14ms
+2026-04-02 00:21:21 [info]: POST /api/auth/login 403 26ms
+2026-04-02 00:21:45 [info]: Mock sending email to harshithan141@gmail.com: Your WaitLessHub Verification Code
+2026-04-02 00:21:45 [info]: POST /api/auth/register 200 667ms
+2026-04-02 00:22:08 [info]: POST /api/auth/login 403 7ms
+2026-04-02 00:22:39 [info]: Mock sending email to basavaraj868488@gmail.com: Your WaitLessHub Verification Code
+2026-04-02 00:22:39 [info]: POST /api/auth/register 200 476ms
+2026-04-02 00:22:50 [info]: POST /api/auth/login 403 11ms
+2026-04-02 00:24:04 [warn]: SMTP credentials not provided. Email functionality is disabled.
+2026-04-02 00:24:04 [info]: MongoDB connected
+2026-04-02 00:24:04 [info]: Initializing cron jobs
+2026-04-02 00:24:04 [info]: Server running on port 5000
+2026-04-02 00:24:48 [warn]: SMTP credentials not provided. Email functionality is disabled.
+2026-04-02 00:24:48 [info]: MongoDB connected
+2026-04-02 00:24:48 [info]: Initializing cron jobs
+2026-04-02 00:24:48 [info]: Server running on port 5000
+2026-04-02 00:24:54 [info]: GET /api/auth/me 401 133ms
+2026-04-02 00:24:54 [info]: GET /api/auth/me 401 11ms
+2026-04-02 00:25:04 [info]: POST /api/auth/login 200 338ms
+2026-04-02 00:25:04 [info]: GET /api/auth/me 200 15ms
+2026-04-02 00:25:19 [info]: GET /api/departments 304 88ms
+2026-04-02 00:25:19 [info]: GET /api/departments 304 17ms
+2026-04-02 00:25:21 [info]: GET /api/doctors?departmentId=69b453908440d801ce0d74ce 304 66ms
+2026-04-02 00:25:27 [info]: POST /api/tokens/generate 201 365ms
+2026-04-02 00:25:31 [info]: GET /api/tokens/status 200 41ms
+2026-04-02 00:25:31 [info]: GET /api/tokens/status 304 116ms
+2026-04-02 00:25:32 [info]: GET /api/departments 304 16ms
+2026-04-02 00:25:32 [info]: GET /api/departments 304 16ms
+2026-04-02 00:25:34 [info]: GET /api/tokens/status 304 21ms
+2026-04-02 00:25:34 [info]: GET /api/tokens/status 304 21ms
+2026-04-02 00:25:36 [info]: GET /api/doctors 304 17ms
+2026-04-02 00:25:36 [info]: GET /api/doctors 304 21ms
+2026-04-02 00:25:38 [info]: GET /api/doctors 304 40ms
+2026-04-02 00:25:38 [info]: GET /api/appointments 200 34ms
+2026-04-02 00:25:38 [info]: GET /api/doctors 304 132ms
+2026-04-02 00:25:38 [info]: GET /api/appointments 304 135ms
+2026-04-02 00:28:46 [warn]: SMTP credentials not provided. Email functionality is disabled.
+2026-04-02 00:28:47 [info]: MongoDB connected
+2026-04-02 00:28:47 [info]: Initializing cron jobs
+2026-04-02 00:28:47 [info]: Server running on port 5000
+2026-04-02 00:28:57 [info]: GET /api/auth/me 304 52ms
+2026-04-02 00:28:57 [info]: GET /api/auth/me 304 12ms
+2026-04-02 00:29:03 [info]: GET /api/departments 200 57ms
+2026-04-02 00:29:04 [info]: GET /api/departments 304 234ms
+2026-04-02 00:29:11 [info]: GET /api/tokens/status 200 53ms
+2026-04-02 00:29:11 [info]: GET /api/tokens/status 304 20ms
+2026-04-02 00:29:14 [info]: GET /api/doctors 200 29ms
+2026-04-02 00:29:14 [info]: GET /api/doctors 304 18ms
+2026-04-02 00:29:15 [info]: GET /api/appointments 200 40ms
+2026-04-02 00:29:15 [info]: GET /api/doctors 304 45ms
+2026-04-02 00:29:15 [info]: GET /api/appointments 304 144ms
+2026-04-02 00:29:15 [info]: GET /api/doctors 304 146ms
+2026-04-02 00:29:19 [info]: GET /api/departments 304 12ms
+2026-04-02 00:29:19 [info]: GET /api/departments 304 14ms
+2026-04-02 00:29:25 [info]: GET /api/tokens/status 304 20ms
+2026-04-02 00:29:25 [info]: GET /api/tokens/status 304 21ms
+2026-04-02 00:29:27 [info]: GET /api/departments 304 13ms
+2026-04-02 00:29:27 [info]: GET /api/departments 304 14ms
+2026-04-02 00:29:32 [info]: GET /api/departments 304 12ms
+2026-04-02 00:29:33 [info]: GET /api/departments 304 11ms
+2026-04-02 00:29:37 [info]: GET /api/doctors 304 15ms
+2026-04-02 00:29:37 [info]: GET /api/doctors 304 13ms
+2026-04-02 00:30:45 [warn]: SMTP credentials not provided. Email functionality is disabled.
+2026-04-02 00:30:46 [info]: MongoDB connected
+2026-04-02 00:30:46 [info]: Initializing cron jobs
+2026-04-02 00:30:46 [info]: Server running on port 5000
+2026-04-02 00:31:54 [info]: GET /api/auth/me 304 52ms
+2026-04-02 00:31:55 [info]: GET /api/auth/me 304 21ms
+2026-04-02 00:31:57 [info]: GET /api/departments 200 23ms
+2026-04-02 00:31:57 [info]: GET /api/departments 304 17ms
+2026-04-02 00:32:30 [warn]: SMTP credentials not provided. Email functionality is disabled.
+2026-04-02 00:32:30 [info]: MongoDB connected
+2026-04-02 00:32:30 [info]: Initializing cron jobs
+2026-04-02 00:32:30 [info]: Server running on port 5000
+2026-04-02 00:34:11 [info]: GET /api/auth/me 304 58ms
+2026-04-02 00:34:11 [info]: GET /api/auth/me 304 10ms
+2026-04-02 00:34:11 [info]: GET /api/departments 200 26ms
+2026-04-02 00:34:11 [info]: GET /api/departments 304 15ms
+2026-04-02 00:34:22 [info]: GET /api/doctors?departmentId=69cd6bdaccfe771f034229ea 200 49ms
+2026-04-02 00:34:27 [info]: GET /api/doctors?departmentId=69cd6bdaccfe771f034229ed 200 22ms
+2026-04-02 00:34:31 [info]: GET /api/doctors 200 38ms
+2026-04-02 00:34:31 [info]: GET /api/doctors 304 23ms
+2026-04-02 00:35:10 [warn]: SMTP credentials not provided. Email functionality is disabled.
+2026-04-02 00:35:11 [info]: MongoDB connected
+2026-04-02 00:35:11 [info]: Initializing cron jobs
+2026-04-02 00:35:11 [info]: Server running on port 5000
+2026-04-02 00:35:54 [info]: GET /api/departments 200 124ms
+2026-04-02 00:35:54 [info]: GET /api/departments 304 114ms
+2026-04-02 00:35:56 [info]: GET /api/doctors?departmentId=69cd6c74e6a848e40ef9e8df 200 37ms
+2026-04-02 00:36:01 [info]: GET /api/doctors 200 121ms
+2026-04-02 00:36:01 [info]: GET /api/doctors 304 158ms
+2026-04-02 00:36:11 [info]: GET /api/departments 304 21ms
+2026-04-02 00:36:11 [info]: GET /api/departments 304 53ms
+2026-04-02 00:36:14 [info]: GET /api/doctors?departmentId=69cd6c74e6a848e40ef9e8dd 200 86ms
+2026-04-02 00:36:27 [info]: GET /api/doctors?departmentId=69cd6c74e6a848e40ef9e8da 200 31ms
