@@ -1,0 +1,22 @@
+{
+  "name": "smart-queue-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WaitLessHub - Smart Digital Queue & Appointment Management System for hospitals and colleges.",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "backend": "npm run dev --workspace backend",
+    "frontend": "npm run dev --workspace frontend",
+    "seed": "npm run seed --workspace backend"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "concurrently": "^9.2.1",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1"
+  }
+}
